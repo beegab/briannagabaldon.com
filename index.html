@@ -110,6 +110,27 @@
     .dark .card h3 { color: var(--cream); }
     .dark .card p { color: rgba(242, 236, 225, 0.72); }
 
+    /* quantum band */
+    .q-head { max-width: 760px; margin: 0 0 52px; }
+    .q-head h2 { margin-bottom: 22px; }
+    .q-lede { font-size: 18.5px; line-height: 1.7; color: rgba(242, 236, 225, 0.8); margin: 0; }
+    .q-lede strong { color: var(--cream); font-weight: 600; }
+    .q-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: q; }
+    .q-card { position: relative; display: flex; flex-direction: column; padding: 28px 28px 30px; border-radius: 16px; background: linear-gradient(180deg, rgba(127, 176, 255, 0.09) 0%, rgba(242, 236, 225, 0.03) 100%); border: 1px solid rgba(242, 236, 225, 0.13); overflow: hidden; transition: border-color 200ms, transform 200ms; }
+    .q-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, var(--sky), rgba(127, 176, 255, 0)); }
+    .q-card:hover { border-color: rgba(127, 176, 255, 0.45); transform: translateY(-2px); }
+    .q-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 26px; }
+    .q-icon { width: 34px; height: 34px; color: var(--sky); }
+    .q-num { font-family: var(--serif); font-size: 15px; color: rgba(242, 236, 225, 0.4); letter-spacing: 0.04em; }
+    .q-card .org { font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sky); margin: 0 0 8px; }
+    .q-card h3 { font-family: var(--serif); font-size: 23px; font-weight: 600; line-height: 1.2; color: var(--cream); margin: 0 0 12px; }
+    .q-card p:last-child { font-size: 15px; line-height: 1.65; color: rgba(242, 236, 225, 0.72); margin: 0; }
+    .q-link { margin: 32px 0 0; font-size: 14px; }
+    .q-link a { color: rgba(242, 236, 225, 0.62); text-decoration: none; border-bottom: 1px solid rgba(242, 236, 225, 0.25); padding-bottom: 2px; transition: color 150ms, border-color 150ms; }
+    .q-link a b { color: var(--cream); font-weight: 600; }
+    .q-link a:hover { color: var(--cream); border-color: var(--sky); }
+    @media (prefers-reduced-motion: reduce) { .q-card, .action { transition: none; } .q-card:hover, .action:hover { transform: none; } }
+
     .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
     .feature { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 30px; }
     .feature .tag { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--blue); margin: 0 0 12px; }
@@ -132,6 +153,10 @@
       .split { grid-template-columns: 1fr; gap: 28px; }
       .split-head { position: static; }
       .cards { grid-template-columns: 1fr; margin-top: 40px; gap: 14px; }
+      .q-grid { grid-template-columns: 1fr; gap: 14px; }
+      .q-head { margin-bottom: 36px; }
+      .q-lede { font-size: 17px; }
+      .q-top { margin-bottom: 18px; }
       .features { grid-template-columns: 1fr; }
     }
     @media (max-width: 720px) {
@@ -247,32 +272,41 @@
 
     <section class="band dark" id="quantum">
       <div class="wrap">
-        <div class="split">
-          <div class="split-head">
-            <p class="label">Quantum</p>
-            <h2>Getting ready for the quantum era.</h2>
-          </div>
-          <div class="prose">
-            <p>Quantum computers are expected to eventually break much of the encryption that protects data today, and data stolen now could be decrypted later. Large platforms are updating their own systems, but most organizations still need to find where their vulnerable encryption lives, decide what to move first, and bring their people along through the change. That gap is where my work is focused.</p>
-          </div>
+        <div class="q-head">
+          <p class="label">Quantum</p>
+          <h2>Getting ready for the quantum era.</h2>
+          <p class="q-lede">Quantum computers are expected to eventually break much of the encryption that protects data today, and data stolen now could be decrypted later. Large platforms are updating their own systems, but most organizations still need to find where their vulnerable encryption lives, decide what to move first, and bring their people along through the change. <strong>That gap is where my work is focused.</strong></p>
         </div>
-        <div class="cards">
-          <article class="card">
+        <div class="q-grid">
+          <article class="q-card">
+            <div class="q-top">
+              <svg class="q-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.6" fill="currentColor"/><ellipse cx="16" cy="16" rx="13" ry="5.2" fill="none" stroke="currentColor" stroke-width="1.4"/><ellipse cx="16" cy="16" rx="13" ry="5.2" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="13" ry="5.2" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(120 16 16)"/></svg>
+              <span class="q-num">01</span>
+            </div>
             <p class="org">Hands-on hardware</p>
             <h3>Neutral-atom quantum computing</h3>
             <p>Bell state preparation and Maximum Independent Set problems on Pasqal hardware, using the Pulser SDK.</p>
           </article>
-          <article class="card">
+          <article class="q-card">
+            <div class="q-top">
+              <svg class="q-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="14" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M11 14v-3.5a5 5 0 0 1 10 0V14" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="16" cy="20" r="1.8" fill="currentColor"/><path d="M16 21.5v2.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <span class="q-num">02</span>
+            </div>
             <p class="org">Readiness</p>
             <h3>Post-quantum migration</h3>
             <p>How organizations take stock of their encryption and prioritize the move to quantum-resistant cryptography.</p>
           </article>
-          <article class="card">
+          <article class="q-card">
+            <div class="q-top">
+              <svg class="q-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="11.5" cy="11" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="21.5" cy="12.5" r="3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.5 25c0-4.2 3.1-7.2 7-7.2s7 3 7 7.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M18.6 19.2c.9-.6 1.9-.9 2.9-.9 3.3 0 5.9 2.6 5.9 6.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <span class="q-num">03</span>
+            </div>
             <p class="org">The human side</p>
             <h3>People through the transition</h3>
             <p>Why security changes stall at the human level, and how to plan migrations around the people who carry them out.</p>
           </article>
         </div>
+        <p class="q-link"><a href="https://qplusu.com" target="_blank" rel="noopener">Building in this space with <b>Q+U</b><span aria-hidden="true"> ↗</span></a></p>
       </div>
     </section>
 
