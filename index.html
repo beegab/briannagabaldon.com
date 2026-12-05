@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brianna Gabaldon</title>
+  <meta name="description" content="Brianna Gabaldon is a product manager working on quantum-era security, technology policy, and the people who live with the systems we build. Brooklyn, New York.">
+  <meta property="og:title" content="Brianna Gabaldon">
+  <meta property="og:description" content="Product manager working on quantum-era security and technology policy.">
+  <meta property="og:url" content="https://briannagabaldon.com">
+  <meta property="og:image" content="https://briannagabaldon.com/assets/brianna.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0B1426">
+  <link rel="canonical" href="https://briannagabaldon.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0B1426;
+      --navy-2: #14264A;
+      --cream: #F2ECE1;
+      --paper: #F8F5EF;
+      --card: #FFFFFF;
+      --ink: #14264A;
+      --soft: #4A5A78;
+      --line: rgba(20, 38, 74, 0.14);
+      --blue: #2A66B8;
+      --sky: #5B9BFF;
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    strong { font-weight: 600; color: var(--ink); }
+
+    /* nav */
+    .nav { position: sticky; top: 0; z-index: 10; background: rgba(242, 236, 225, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+    .nav ul { list-style: none; margin: 0 auto; padding: 0 20px; height: 56px; display: flex; justify-content: center; align-items: center; gap: 40px; }
+    .nav a { color: var(--ink); font-size: 15px; font-weight: 500; }
+    .nav a:hover { color: var(--blue); text-decoration: none; }
+
+    /* hero */
+    .hero { position: relative; color: var(--cream); background: linear-gradient(160deg, #0B1426 0%, #14264A 100%); overflow: hidden; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: url("assets/galaxy.jpg") center / cover no-repeat; opacity: 0.35; mix-blend-mode: screen; }
+    .hero::after { content: ""; position: absolute; width: 760px; height: 760px; right: -220px; top: -260px; border-radius: 50%; border: 1px solid rgba(91, 155, 255, 0.22); box-shadow: 0 0 0 60px rgba(91, 155, 255, 0.035), 0 0 0 140px rgba(91, 155, 255, 0.025); }
+    .hero-inner { position: relative; z-index: 1; max-width: 1000px; margin: 0 auto; padding: 80px 32px 88px; display: grid; grid-template-columns: 200px 1fr; gap: 56px; align-items: center; }
+    .portrait { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 4px solid rgba(242, 236, 225, 0.85); box-shadow: 0 0 0 10px rgba(91, 155, 255, 0.18), 0 20px 50px rgba(0, 0, 0, 0.35); }
+    .eyebrow { display: inline-block; font-size: 11.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cream); background: rgba(91, 155, 255, 0.16); border: 1px solid rgba(91, 155, 255, 0.45); border-radius: 999px; padding: 6px 16px; margin-bottom: 18px; }
+    .hero h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(40px, 5.2vw, 60px); line-height: 1.05; letter-spacing: -0.01em; margin: 0 0 12px; }
+    .subtitle { color: var(--sky); font-weight: 500; font-size: 16.5px; margin: 0 0 18px; }
+    .tagline { font-family: var(--serif); font-style: italic; font-size: 19px; line-height: 1.55; color: rgba(242, 236, 225, 0.82); max-width: 54ch; margin: 0 0 30px; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; font-size: 14.5px; font-weight: 600; padding: 11px 22px; border-radius: 8px; border: 1px solid rgba(242, 236, 225, 0.35); color: var(--cream); background: rgba(242, 236, 225, 0.06); }
+    .btn.primary { background: var(--cream); color: var(--navy); border-color: var(--cream); }
+    .btn:hover { text-decoration: none; background: rgba(242, 236, 225, 0.14); }
+    .btn.primary:hover { background: #fff; }
+
+    /* credentials strip */
+    .strip { background: var(--card); border-bottom: 1px solid var(--line); }
+    .strip-inner { max-width: 1000px; margin: 0 auto; padding: 30px 32px; display: flex; justify-content: center; flex-wrap: wrap; gap: 20px 64px; align-items: flex-end; }
+    .strip-group { text-align: center; }
+    .strip-label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--soft); margin-bottom: 8px; }
+    .marks { display: flex; gap: 36px; justify-content: center; flex-wrap: wrap; }
+    .mark { font-family: var(--serif); font-size: 21px; font-weight: 600; color: var(--navy-2); letter-spacing: 0.01em; line-height: 1.2; }
+    .mark small { display: block; font-family: var(--sans); font-size: 10.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
+
+    /* latest band */
+    .latest { background: var(--navy); color: var(--cream); }
+    .latest-inner { max-width: 1000px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; font-size: 14.5px; justify-content: center; }
+    .latest-label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--sky); }
+    .latest span.item b { font-weight: 600; }
+    .latest span.item em { font-style: normal; color: rgba(242, 236, 225, 0.65); }
+
+    /* sections */
+    section.block { max-width: 820px; margin: 0 auto; padding: 84px 32px 8px; }
+    .label { font-size: 11.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--blue); margin: 0 0 10px; }
+    h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 3.6vw, 38px); line-height: 1.15; color: var(--ink); margin: 0 0 24px; }
+    section.block > p { margin: 0 0 18px; color: #26324d; }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 30px 0 36px; }
+    .chip { font-size: 13px; font-weight: 500; padding: 6px 14px; border-radius: 999px; background: #EAF1FB; border: 1px solid #CFDDF2; color: var(--navy-2); }
+    .chip.warm { background: #F6EEE1; border-color: #E8D9BF; }
+
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--navy-2); border-radius: 10px; padding: 22px 22px 24px; }
+    .card .org { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue); margin-bottom: 8px; }
+    .card h3 { font-family: var(--sans); font-size: 16.5px; font-weight: 600; line-height: 1.35; margin: 0 0 8px; color: var(--ink); }
+    .card p { font-size: 14.5px; line-height: 1.6; color: var(--soft); margin: 0; }
+    .card.dark { background: linear-gradient(160deg, #0B1426, #14264A); border-color: transparent; border-top-color: var(--sky); }
+    .card.dark .org { color: var(--sky); }
+    .card.dark h3 { color: var(--cream); }
+    .card.dark p { color: rgba(242, 236, 225, 0.75); }
+
+    /* featured work */
+    .feature { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 10px; padding: 26px 28px; margin: 0 0 18px; }
+    .feature .tag { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: var(--blue); margin-bottom: 8px; }
+    .feature h3 { font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.25; margin: 0 0 6px; color: var(--ink); }
+    .feature .by { font-size: 14px; color: var(--soft); margin: 0 0 12px; }
+    .feature p { font-size: 15.5px; color: #26324d; margin: 0; }
+
+    /* contact */
+    .contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 28px; }
+    .contact-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+    .contact-card span { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); margin-bottom: 4px; }
+    .contact-card a { font-weight: 600; font-size: 15.5px; word-break: break-word; }
+
+    footer { margin-top: 96px; background: var(--navy); color: rgba(242, 236, 225, 0.7); font-size: 13.5px; text-align: center; padding: 28px 20px; }
+    footer a { color: var(--cream); }
+
+    @media (max-width: 820px) {
+      .nav ul { gap: 22px; }
+      .hero-inner { grid-template-columns: 1fr; text-align: center; padding: 56px 24px 64px; gap: 28px; justify-items: center; }
+      .portrait { width: 156px; height: 156px; }
+      .tagline { margin-left: auto; margin-right: auto; }
+      .buttons { justify-content: center; }
+      .eyebrow { font-size: 10.5px; letter-spacing: 0.1em; }
+      .latest-inner { flex-direction: column; gap: 6px; padding: 18px 24px; }
+      section.block { padding: 64px 24px 4px; }
+      .cards, .contact-grid { grid-template-columns: 1fr; }
+      .marks { gap: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#quantum">Quantum</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <img class="portrait" src="assets/brianna.jpg" alt="Brianna Gabaldon" width="200" height="200">
+      <div>
+        <span class="eyebrow">Quantum-Era Security · Technology Policy · Product</span>
+        <h1>Brianna Gabaldon</h1>
+        <p class="subtitle">Product Manager · Post-Quantum Readiness · Human-Centered Security</p>
+        <p class="tagline">Helping people and organizations get ready for the security challenges of the quantum era, starting with the humans who have to live with the change.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#quantum">See My Work</a>
+          <a class="btn" href="https://www.linkedin.com/in/brianna-gabaldon-328011149/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="strip">
+    <div class="strip-inner">
+      <div class="strip-group">
+        <div class="strip-label">Product</div>
+        <div class="marks"><div class="mark">Microsoft<small>Windows 11</small></div></div>
+      </div>
+      <div class="strip-group">
+        <div class="strip-label">Research and study</div>
+        <div class="marks">
+          <div class="mark">NYU<small>Global Security &amp; Cyber Crime</small></div>
+          <div class="mark">Virginia Tech<small>Computer Science</small></div>
+          <div class="mark">Carnegie Mellon<small>HCI Research</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="latest">
+    <div class="latest-inner">
+      <span class="latest-label">Latest</span>
+      <span class="item"><b>Two prizes at the Real Quantum Hackathon</b> <em>· neutral-atom quantum hardware</em></span>
+      <span class="item"><b>The Human Architecture of Cyber Risk</b> <em>· NYU thesis with distinction, 2026</em></span>
+    </div>
+  </div>
+
+  <section class="block" id="about">
+    <p class="label">About</p>
+    <h2>Security, designed around people.</h2>
+    <p>I am a Product Manager at <strong>Microsoft</strong>, where I lead the <strong>Windows 11 taskbar</strong>, an interface used on more than 1.4 billion devices worldwide. My work covers the everyday experience of how people open, find, and move between their apps, along with privacy, accessibility, and compliance with the <strong>EU's Digital Markets Act</strong> and <strong>European Accessibility Act</strong>. Before that, I worked on how Windows updates roll out to devices around the world.</p>
+    <p>My focus increasingly sits where security meets quantum technology. After my team won two prizes at the <strong>Real Quantum Hackathon</strong>, where we ran algorithms on Pasqal's neutral-atom quantum hardware, I began exploring how organizations can prepare for <strong>post-quantum cryptography</strong> and the security challenges of the quantum era.</p>
+    <p>I hold an <strong>M.S. in Global Security, Conflict, and Cyber Crime</strong> from New York University, where my thesis earned distinction, and a <strong>B.S. in Computer Science</strong> from Virginia Tech. I was also an undergraduate researcher in human-computer interaction at Carnegie Mellon University.</p>
+
+    <div class="chips">
+      <span class="chip">Post-Quantum Cryptography</span>
+      <span class="chip">Quantum-Era Security</span>
+      <span class="chip">Human-Centered Security</span>
+      <span class="chip warm">EU Digital Markets Act</span>
+      <span class="chip warm">European Accessibility Act</span>
+      <span class="chip">Privacy &amp; Accessibility</span>
+      <span class="chip">Product at Scale</span>
+      <span class="chip warm">Technology Policy</span>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="org">Microsoft</div>
+        <h3>Product Manager, Windows 11 Taskbar</h3>
+        <p>Everyday experience on more than 1.4 billion devices, including privacy, accessibility, and EU regulatory compliance.</p>
+      </div>
+      <div class="card">
+        <div class="org">NYU x Microsoft</div>
+        <h3>Advisor, Ethical Tech CoLab</h3>
+        <p>Advises teams prototyping tools for disaster response, cultural heritage repatriation, and diplomacy.</p>
+      </div>
+      <div class="card dark">
+        <div class="org">Real Quantum Hackathon</div>
+        <h3>Two prizes</h3>
+        <p>Team project run on Pasqal's neutral-atom quantum hardware.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="quantum">
+    <p class="label">Quantum</p>
+    <h2>Getting ready for the quantum era.</h2>
+    <p>Quantum computers are expected to eventually break much of the encryption that protects data today, and data stolen now could be decrypted later. Large platforms are updating their own systems, but most organizations still need to find where their vulnerable encryption lives, decide what to move first, and bring their people along through the change. That gap is where my work is focused.</p>
+    <div class="cards" style="margin-top: 30px;">
+      <div class="card dark">
+        <div class="org">Hands-on hardware</div>
+        <h3>Neutral-atom quantum computing</h3>
+        <p>Bell state preparation and Maximum Independent Set problems on Pasqal hardware, using the Pulser SDK.</p>
+      </div>
+      <div class="card">
+        <div class="org">Readiness</div>
+        <h3>Post-quantum migration</h3>
+        <p>How organizations take stock of their encryption and prioritize the move to quantum-resistant cryptography.</p>
+      </div>
+      <div class="card">
+        <div class="org">The human side</div>
+        <h3>People through the transition</h3>
+        <p>Why security changes stall at the human level, and how to plan migrations around the people who carry them out.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="research">
+    <p class="label">Research and Writing</p>
+    <h2>Selected work</h2>
+    <div class="feature">
+      <div class="tag">Thesis with distinction · New York University · 2026</div>
+      <h3>The Human Architecture of Cyber Risk</h3>
+      <p class="by">M.S. in Global Security, Conflict, and Cyber Crime</p>
+      <p>Combines quantitative analysis of the Verizon Community Database with a small-business case study to show why cybersecurity frameworks fail micro-businesses by treating them as scaled-down enterprises, and proposes alternatives built around how small organizations actually work.</p>
+    </div>
+    <div class="feature">
+      <div class="tag">Policy memo</div>
+      <h3>From Gender Budgets to Gender Compute</h3>
+      <p class="by">Written for a UN Women audience</p>
+      <p>Proposes a Gender-Responsive AI Inputs framework that adapts gender-responsive budgeting to AI training data, team composition, compute access, and deployment context.</p>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <p class="label">Contact</p>
+    <h2>Get in touch</h2>
+    <p>I welcome conversations about post-quantum readiness, security and technology policy, and building products around the people who use them. Speaking invitations, research collaborations, and professional connections are all welcome.</p>
+    <div class="contact-grid">
+      <div class="contact-card"><span>LinkedIn</span><a href="https://www.linkedin.com/in/brianna-gabaldon-328011149/" target="_blank" rel="noopener">Brianna Gabaldon</a></div>
+      <div class="contact-card"><span>Email</span><a href="mailto:briannag125@gmail.com">briannag125@gmail.com</a></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Brianna Gabaldon · Brooklyn, New York · <a href="https://www.linkedin.com/in/brianna-gabaldon-328011149/" target="_blank" rel="noopener">LinkedIn</a></footer>
+</body>
+</html>
