@@ -81,6 +81,16 @@
     .mark { font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--ink); line-height: 1.2; }
     .mark small { display: block; margin-top: 4px; font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue); }
 
+
+    .mark { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 8px; min-height: 72px; }
+    .mark .logo { display: block; width: auto; max-width: min(190px, 100%); object-fit: contain; }
+    .mark small { margin-top: 0; }
+    .org-logos { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; }
+    .org-logos img { display: block; width: auto; }
+    .org-logos .x { font-size: 15px; color: var(--soft); }
+    .feature { position: relative; }
+    .feature-logo { position: absolute; top: 26px; right: 28px; margin: 0; }
+    @media (max-width: 720px) { .feature-logo { position: static; margin: 0 0 14px; } }
     /* sections */
     .band { padding: 96px 0; }
     .band.white { background: var(--white); }
@@ -220,10 +230,10 @@
     <div class="wrap">
       <p class="creds-label">Experience and education</p>
       <div class="marks">
-        <div class="mark">Microsoft<small>Product Manager</small></div>
-        <div class="mark">NYU<small>Global Security &amp; Cyber Crime</small></div>
-        <div class="mark">Virginia Tech<small>Computer Science</small></div>
-        <div class="mark">Carnegie Mellon<small>HCI Research</small></div>
+        <div class="mark"><img src="assets/logos/microsoft.png" alt="Microsoft" class="logo" style="max-height:30px"><small>Product Manager</small></div>
+        <div class="mark"><img src="assets/logos/nyu.png" alt="New York University" class="logo" style="max-height:30px"><small>Global Security &amp; Cyber Crime</small></div>
+        <div class="mark"><img src="assets/logos/vt.png" alt="Virginia Tech" class="logo" style="max-height:46px"><small>Computer Science</small></div>
+        <div class="mark"><img src="assets/logos/cmu.png" alt="Carnegie Mellon University" class="logo" style="max-height:22px"><small>HCI Research</small></div>
       </div>
     </div>
   </section>
@@ -255,12 +265,12 @@
 
         <div class="cards">
           <article class="card">
-            <p class="org">Microsoft</p>
+            <p class="org org-logos"><img src="assets/logos/microsoft.png" alt="Microsoft" style="height:20px"></p>
             <h3>Product Manager, Windows 11 Taskbar</h3>
             <p>Everyday experience on more than 1.4 billion devices, including privacy, accessibility, and EU regulatory compliance.</p>
           </article>
           <article class="card">
-            <p class="org">NYU x Microsoft</p>
+            <p class="org org-logos"><img src="assets/logos/nyu.png" alt="New York University" style="height:24px"><span class="x" aria-label="and">×</span><img src="assets/logos/microsoft.png" alt="Microsoft" style="height:20px"></p>
             <h3>Advisor, Ethical Tech CoLab</h3>
             <p>Advises teams prototyping tools for disaster response, cultural heritage repatriation, and diplomacy.</p>
           </article>
@@ -321,7 +331,8 @@
         </div>
         <div class="features">
           <article class="feature">
-            <p class="tag">Thesis with distinction · NYU · 2026</p>
+            <p class="org-logos feature-logo"><img src="assets/logos/nyu.png" alt="New York University" style="height:26px"></p>
+            <p class="tag">Thesis with distinction · 2026</p>
             <h3>The Human Architecture of Cyber Risk</h3>
             <p class="by">M.S. in Global Security, Conflict, and Cyber Crime</p>
             <p>Combines quantitative analysis of the Verizon Community Database with a small-business case study to show why cybersecurity frameworks fail micro-businesses by treating them as scaled-down enterprises, and proposes alternatives built around how small organizations actually work.</p>
